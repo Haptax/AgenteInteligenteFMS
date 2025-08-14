@@ -1,0 +1,18 @@
+# Ignora los archivos y carpetas de Unity que no deben ser versionados.
+# Libraries
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+
+# Packages
+Packages/
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# Otros archivos
+*.csproj
+*.unityproj
+*.sln
